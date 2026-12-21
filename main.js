@@ -53,3 +53,14 @@ if (log) {
       if (k >= t.length) { done.push('<span class="' + cl + '">' + esc(t) + '</span>'); i++; k = 0; setTimeout(tick, 380); } else setTimeout(tick, 22); }; tick(); }
 }
 }
+
+/* custom cursor */
+if (matchMedia('(hover: hover) and (pointer: fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const d = document.createElement('div'), r = document.createElement('div');
+  d.className = 'cur-dot'; r.className = 'cur-ring'; document.body.append(d, r);
+  let x = innerWidth / 2, y = innerHeight / 2, rx = x, ry = y, on = false;
+  addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; x = e.clientX; y = e.clientY; d.style.transform = `translate(${x}px,${y}px)`; if (!on) { on = true; rx = x; ry = y; document.documentElement.classList.add('has-cur'); } r.classList.toggle('hov', !!e.target.closest('a,button,summary,.os')); });
+  document.addEventListener('pointerleave', () => { document.documentElement.classList.remove('has-cur'); on = false; });
+  addEventListener('pointerdown', () => r.classList.add('down')); addEventListener('pointerup', () => r.classList.remove('down'));
+  const loop = () => { rx += (x - rx) * .18; ry += (y - ry) * .18; r.style.transform = `translate(${rx}px,${ry}px)`; requestAnimationFrame(loop); }; loop();
+}

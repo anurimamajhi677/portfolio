@@ -45,3 +45,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
  @keyframes rise{from{opacity:.1;transform:translateY(36px) scale(.98)}to{opacity:1;transform:none}}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.bigname{background-size:100% 46%}}
+
+/* custom cursor: glowing dot + trailing ring (mouse/trackpad only) */
+.cur-dot,.cur-ring{position:fixed;left:0;top:0;pointer-events:none;z-index:9999;border-radius:50%;opacity:0;transition:opacity .3s}
+.cur-dot{width:8px;height:8px;margin:-4px 0 0 -4px;background:#fff;box-shadow:0 0 12px 3px var(--c),0 0 24px 6px #7c5cff88}
+.cur-ring{width:38px;height:38px;margin:-19px 0 0 -19px;border:1.5px solid #22d3eecc;box-shadow:0 0 18px -4px var(--v) inset;transition:opacity .3s,width .25s,height .25s,margin .25s,border-color .25s,background .25s}
+.cur-ring.hov{width:64px;height:64px;margin:-32px 0 0 -32px;border-color:#f472b6;background:#7c5cff1f}
+.cur-ring.down{width:26px;height:26px;margin:-13px 0 0 -13px}
+.has-cur,.has-cur *{cursor:none!important}
+.has-cur .cur-dot,.has-cur .cur-ring{opacity:1}
