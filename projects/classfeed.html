@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClassFeed · Anurima Majhi</title>
+<meta name="description" content="A study app for school students: short study cards that feel like scrolling, a hard-to-fake focus timer and a weekly league.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<style>
+.ph{--k:#ec4899;position:relative;padding:150px 0 70px;overflow:hidden;background:radial-gradient(ellipse at 20% 0%,color-mix(in oklab,var(--k) 35%,transparent),transparent 60%)}
+.ph .back{font-family:"Geist Mono",monospace;font-size:13px;color:var(--soft);text-decoration:none}.ph .back:hover{color:#fff}
+.ph .tag{display:block;margin:26px 0 12px;font-family:"Geist Mono",monospace;font-size:12.5px;color:color-mix(in oklab,var(--k) 55%,#fff)}
+.ph h1{font-size:clamp(34px,5vw,62px);font-weight:800;max-width:16em}
+.ph p{color:var(--soft);font-size:18px;max-width:40em;margin:18px 0 26px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--rule);border-radius:16px;overflow:hidden;margin-top:34px}
+.facts div{padding:18px 20px;border-right:1px solid var(--rule);background:#ffffff05}.facts div:last-child{border-right:0}
+.facts small{display:block;font-family:"Geist Mono",monospace;font-size:11.5px;color:#8f98c7}.facts b{font-size:17px}
+.sec{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,2fr);gap:clamp(18px,4vw,56px);padding:40px 0;border-top:1px solid var(--rule)}
+.sec h2{font-size:24px}.sec h2 small{display:block;font-family:"Geist Mono",monospace;font-size:12px;font-weight:500;color:color-mix(in oklab,var(--k) 55%,#fff);margin-bottom:8px}
+.sec p{margin:0 0 12px;color:#c9cff0}.sec ul,.sec ol{margin:0;padding-left:20px;color:#c9cff0}.sec li{margin-bottom:8px}.sec li b{color:#fff}
+.dec{display:grid;gap:10px}.dec div{border:1px solid var(--rule);border-left:3px solid var(--k);border-radius:10px;padding:12px 16px;background:#ffffff05}
+.dec b{display:block;margin-bottom:4px}.dec span{color:var(--soft);font-size:15px}
+.mx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.mx div{border:1px solid var(--rule);border-radius:12px;padding:16px;background:#ffffff05}
+.mx small{display:block;font-family:"Geist Mono",monospace;font-size:11px;color:#8f98c7;margin-bottom:6px}.mx b{font-size:15.5px}
+.next{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:40px 0 80px;border-top:1px solid var(--rule)}
+@media(max-width:820px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div{border-bottom:1px solid var(--rule)}.sec{grid-template-columns:minmax(0,1fr)}.mx{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<nav class="nav" aria-label="Main"><a class="logo" href="../index.html"><i></i>anurima.majhi</a><div class="links"><a href="../index.html#work">Work</a><a href="../index.html#case-studies">Case studies</a><a href="../index.html#approach">Approach</a><a href="../index.html#experience">Experience</a></div><a class="hire" href="../index.html#contact">Hire me</a></nav>
+<header class="ph"><div class="wrap"><a class="back" href="../index.html#work">← all work</a><span class="tag">edtech · discovery → prototype</span><h1>Study content that feels like scrolling, for students who struggle with textbooks.</h1><p>Students spend hours on short-video apps but find textbooks hard to start. ClassFeed turns CBSE and Olympiad topics into short cards and quick checks, with a focus timer and a weekly league that rewards consistency.</p><div class="cta" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn main" href="https://www.figma.com/proto/2RwJTMlXEzkFkwP2d8d8X9/ClassFeed?node-id=1-23&starting-point-node-id=1-23" target="_blank" rel="noopener noreferrer">Open clickable prototype ↗</a></div><div class="facts"><div><small>role</small><b>Product manager</b></div><div><small>phase 1 users</small><b>Class 9–10, CBSE + Olympiad</b></div><div><small>built with</small><b>PRD · Figma · Lovable</b></div><div><small>status</small><b>Tested prototype</b></div></div></div></header>
+<main class="wrap"><section class="sec rv"><h2><small>01 · problem</small>Why it matters</h2><div><p>Students in tier 1 and tier 2 cities open social media "for five minutes" and lose an hour. Study apps feel like homework, so they are opened last.</p></div></section>
+<section class="sec rv"><h2><small>02 · users</small>Who it's for</h2><div><ul><li><b>Phase 1:</b> class 9–10 students preparing for CBSE boards and Olympiads, who study 2–3 hours a day</li><li><b>Later:</b> younger classes, and class 11–12 for NEET and JEE</li><li><b>Parents</b> sign up with their phone number, so the child's account stays linked to them</li></ul></div></section>
+<section class="sec rv"><h2><small>03 · solution</small>What I designed</h2><div><ul><li><b>Study feed</b>: swipe through short topic cards with quick checks</li><li><b>Focus timer</b> the student sets; leaving the app breaks the session</li><li><b>"Still studying?" check</b>: a 👍 prompt every 30 minutes that stays for 1 minute; no tap ends the session</li><li><b>Breaks</b> up to 15 minutes, then a "break over" prompt</li><li><b>Weekly league</b> that resets every week; top 3 for consistency, not just hours</li></ul></div></section>
+<section class="sec rv"><h2><small>04 · decisions</small>Trade-offs I made</h2><div><div class="dec"><div><b>Weekly reset over an all-time board</b><span>An all-time leaderboard is won by the same few students. A weekly reset gives everyone a fresh start.</span></div><div><b>Light-touch check, not a camera</b><span>A camera would prove attention but breaks trust with parents and children. A 1-minute 👍 check is enough to stop fake hours.</span></div><div><b>Start narrow</b><span>One class band and one board first, so content quality can be checked before scaling.</span></div></div></div></section>
+<section class="sec rv"><h2><small>05 · metrics</small>How I'd measure it</h2><div><div class="mx"><div><small>primary</small><b>Weekly active students with 3+ focus sessions</b></div><div><small>learning</small><b>Quick-check accuracy over 4 weeks</b></div><div><small>guardrail</small><b>Average daily screen time stays within the target set</b></div></div></div></section>
+<div class="next"><a class="btn ghost" href="../index.html#work">← Back to all work</a><a class="btn main" href="creatorready.html">Next: CreatorReady →</a></div></main>
+<footer class="foot"><div class="wrap"><div class="bigname" aria-hidden="true">Anurima.</div><ul><li><a href="https://www.linkedin.com/in/anurima-majhi-117191241/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li><li><a href="https://github.com/anurimamajhi677" target="_blank" rel="noopener noreferrer">GitHub</a></li><li>© 2026 Anurima Majhi</li></ul></div></footer>
+</body></html>

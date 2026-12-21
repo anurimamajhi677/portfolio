@@ -1,0 +1,47 @@
+:root{color-scheme:dark;--bg:#05060f;--bg2:#0a0c1c;--ink:#eef0ff;--soft:#9aa3c7;--rule:#1c2244;--line:#2a3266;--v:#7c5cff;--c:#22d3ee;--p:#f472b6;--a:#fbbf24;--g:#34d399}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Geist,system-ui,sans-serif;overflow-x:clip;background-image:linear-gradient(#ffffff05 1px,transparent 1px),linear-gradient(90deg,#ffffff05 1px,transparent 1px);background-size:56px 56px}
+h1,h2,h3,h4{margin:0;line-height:1.08;font-weight:700;letter-spacing:-.015em}
+a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--c);outline-offset:3px;border-radius:6px}
+.mono{font-family:"Geist Mono",ui-monospace,monospace}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.grad{background:linear-gradient(95deg,#c4b8ff,#7ee8fa 55%,#f9a8d4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{font-family:"Geist Mono",monospace;font-size:12.5px;color:var(--c);display:flex;align-items:center;gap:10px;margin:0 0 14px}
+.eyebrow::before{content:"";width:22px;height:2px;background:linear-gradient(90deg,var(--v),var(--c))}
+.h2{font-size:clamp(34px,4.6vw,58px)}
+.sub{color:var(--soft);max-width:40em;margin:14px 0 0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--line);transition:transform .2s,box-shadow .2s,border-color .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.main{background:linear-gradient(90deg,var(--v),#5b8cff 55%,var(--c));background-size:200% 100%;border:0;color:#fff;animation:sheen 6s ease-in-out infinite}
+.btn.main:hover{box-shadow:0 0 30px -4px #7c5cffaa}
+.btn.ghost:hover{border-color:var(--c);background:#ffffff0a}
+@keyframes sheen{0%,100%{background-position:0 0}50%{background-position:100% 0}}
+
+/* floating nav */
+.nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;width:min(860px,calc(100% - 24px));display:flex;align-items:center;justify-content:space-between;gap:14px;padding:8px 8px 8px 18px;border-radius:999px;background:#0b0e22cc;backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:0 18px 50px -20px #000}
+.nav .logo{font-family:"Geist Mono",monospace;font-weight:500;text-decoration:none;font-size:14px;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.nav .logo i{width:9px;height:9px;border-radius:50%;background:var(--c);box-shadow:0 0 12px var(--c);animation:ping 2s infinite}
+.nav .links{display:flex;gap:4px;flex-wrap:wrap;justify-content:center}
+.nav .links a{text-decoration:none;font-size:14.5px;color:var(--soft);padding:8px 12px;border-radius:999px;transition:color .2s,background .2s}
+.nav .links a:hover{color:var(--ink);background:#ffffff0d}
+.nav .hire{text-decoration:none;font-weight:600;font-size:14px;padding:9px 16px;border-radius:999px;background:linear-gradient(90deg,var(--v),var(--c));color:#fff;white-space:nowrap}
+@keyframes ping{0%{box-shadow:0 0 0 0 #22d3ee88}70%{box-shadow:0 0 0 9px #22d3ee00}100%{box-shadow:0 0 0 0 #22d3ee00}}
+@media(max-width:700px){.nav .links{display:none}}
+
+/* footer */
+.foot{padding:40px max(5vw,16px) 30px;border-top:1px solid var(--rule);overflow:hidden}
+.foot .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.bigname{font-size:clamp(64px,15vw,210px);font-weight:800;line-height:.85;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px #3a4280;background:linear-gradient(90deg,var(--v),var(--c),var(--p)) 0 100%/100% 0 no-repeat;-webkit-background-clip:text;background-clip:text;animation:fillup 3.5s cubic-bezier(.2,.7,.2,1) .4s forwards}
+@keyframes fillup{to{background-size:100% 46%}}
+.foot ul{list-style:none;margin:0;padding:0;text-align:right;color:var(--soft);font-size:15px}
+.foot li{margin:6px 0}.foot a{text-decoration:none}.foot a:hover{color:var(--c)}
+
+/* reveal */
+@supports (animation-timeline: view()){
+ .rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 30%}
+ @keyframes rise{from{opacity:.1;transform:translateY(36px) scale(.98)}to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.bigname{background-size:100% 46%}}
