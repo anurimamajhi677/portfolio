@@ -63,3 +63,5 @@ summary .new-tag{position:absolute}.is-new summary{position:relative}.new-tag{po
 @keyframes newGlow{0%,100%{box-shadow:0 0 0 1px rgba(124,92,255,.35),0 0 0 rgba(124,92,255,0)}50%{box-shadow:0 0 0 1px rgba(34,211,238,.7),0 0 34px rgba(124,92,255,.35)}}
 @keyframes newShine{to{background-position:300% 0}}
 @keyframes newPulse{50%{transform:scale(.5);opacity:.4}}
+
+.morex{margin-top:18px}.morex>summary{cursor:pointer;list-style:none;display:inline-flex;gap:8px;align-items:center;padding:10px 16px;border:1px solid #ffffff22;border-radius:999px;font:500 13px "Geist Mono",monospace;color:#c7cdf0}.morex>summary::-webkit-details-marker{display:none}.morex>summary::after{content:"↓"}.morex[open]>summary::after{content:"↑"}.morex[open]>summary{margin-bottom:16px}
