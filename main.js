@@ -64,3 +64,19 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches && !matchMedia('(pr
   addEventListener('pointerdown', () => r.classList.add('down')); addEventListener('pointerup', () => r.classList.remove('down'));
   const loop = () => { rx += (x - rx) * .18; ry += (y - ry) * .18; r.style.transform = `translate(${rx}px,${ry}px)`; requestAnimationFrame(loop); }; loop();
 }
+
+// Items with data-added show a "New" tag and move to the top of their list for 7 days.
+(() => {
+  const DAYS = 7, now = Date.now();
+  document.querySelectorAll('[data-added]').forEach(el => {
+    const added = Date.parse(el.dataset.added + 'T00:00:00+05:30');
+    if (isNaN(added) || now - added > DAYS * 864e5 || now < added) return;
+    el.classList.add('is-new');
+    const tag = document.createElement('span');
+    tag.className = 'new-tag';
+    tag.textContent = el.dataset.newLabel || 'New';
+    el.prepend(tag);
+    const p = el.parentElement;
+    if (p && p.firstElementChild !== el) p.insertBefore(el, p.firstElementChild);
+  });
+})();
