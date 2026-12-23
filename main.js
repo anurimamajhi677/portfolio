@@ -75,8 +75,8 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches && !matchMedia('(pr
     const tag = document.createElement('span');
     tag.className = 'new-tag';
     tag.textContent = el.dataset.newLabel || 'New';
-    el.prepend(tag);
-    const p = el.parentElement;
-    if (p && p.firstElementChild !== el) p.insertBefore(el, p.firstElementChild);
+    (el.tagName === 'DETAILS' ? el.querySelector('summary') : el).prepend(tag);
+    const first = el.parentElement && [...el.parentElement.children].find(c => c.tagName === el.tagName);
+    if (first && first !== el) first.before(el);
   });
 })();
