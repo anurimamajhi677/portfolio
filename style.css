@@ -65,3 +65,10 @@ summary .new-tag{position:absolute}.is-new summary{position:relative}.new-tag{po
 @keyframes newPulse{50%{transform:scale(.5);opacity:.4}}
 
 .morex{margin-top:18px}.morex>summary{cursor:pointer;list-style:none;display:inline-flex;gap:8px;align-items:center;padding:10px 16px;border:1px solid #ffffff22;border-radius:999px;font:500 13px "Geist Mono",monospace;color:#c7cdf0}.morex>summary::-webkit-details-marker{display:none}.morex>summary::after{content:"↓"}.morex[open]>summary::after{content:"↑"}.morex[open]>summary{margin-bottom:16px}
+
+.latest{position:fixed;left:50%;top:14px;transform:translateX(-50%);z-index:60;display:flex;gap:12px;align-items:center;padding:10px 18px;border-radius:999px;background:linear-gradient(90deg,#22c55e,#22d3ee);color:#04111a;font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 8px 30px rgba(34,211,238,.35);max-width:92vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;animation:newIn .6s ease-out both}
+.latest b{background:#04111a;color:#fff;border-radius:999px;padding:2px 8px;font-size:12px}
+.latest span{opacity:.8}
+.latest[hidden]{display:none}
+[id]{scroll-margin-top:90px}
+.flash{outline:3px solid #22d3ee;outline-offset:6px;border-radius:18px;transition:outline-color 2s}

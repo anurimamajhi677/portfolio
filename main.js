@@ -65,12 +65,15 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches && !matchMedia('(pr
   const loop = () => { rx += (x - rx) * .18; ry += (y - ry) * .18; r.style.transform = `translate(${rx}px,${ry}px)`; requestAnimationFrame(loop); }; loop();
 }
 
-// Items with data-added show a "New" tag and move to the top of their list for 7 days.
+// Items with data-added show a "New" tag for 7 days. Newest goes first in its list,
+// and the newest one overall gets a "Latest" bar at the top of the page.
 (() => {
   const DAYS = 7, now = Date.now();
-  document.querySelectorAll('[data-added]').forEach(el => {
-    const added = Date.parse(el.dataset.added + 'T00:00:00+05:30');
-    if (isNaN(added) || now - added > DAYS * 864e5 || now < added) return;
+  const t = el => Date.parse(el.dataset.added + 'T00:00:00+05:30');
+  const fresh = [...document.querySelectorAll('[data-added]')]
+    .filter(el => { const a = t(el); return !isNaN(a) && now >= a && now - a <= DAYS * 864e5; })
+    .sort((a, b) => t(a) - t(b));
+  fresh.forEach(el => {
     el.classList.add('is-new');
     const tag = document.createElement('span');
     tag.className = 'new-tag';
@@ -79,4 +82,21 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches && !matchMedia('(pr
     const first = el.parentElement && [...el.parentElement.children].find(c => c.tagName === el.tagName);
     if (first && first !== el) first.before(el);
   });
+  const top = fresh[fresh.length - 1], bar = document.getElementById('latest');
+  if (top && top.id && bar) {
+    const h = top.querySelector('h3');
+    bar.href = '#' + top.id;
+    bar.innerHTML = '<b>New</b> ' + (h ? h.textContent : 'Latest work') + ' <span>Open →</span>';
+    bar.hidden = false;
+  }
+  // Opening a link like /#sharechat opens that card and scrolls to it.
+  const go = () => {
+    const el = location.hash && document.getElementById(location.hash.slice(1));
+    if (!el) return;
+    if (el.tagName === 'DETAILS') el.open = true;
+    el.classList.add('rv', 'in');
+    setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }), 150);
+    el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 2400);
+  };
+  addEventListener('hashchange', go); go();
 })();
