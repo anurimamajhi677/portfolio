@@ -66,7 +66,7 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches && !matchMedia('(pr
 }
 
 // Items with data-added show a "New" tag for 7 days. Newest goes first in its list,
-// and the newest one overall gets a "Latest" bar at the top of the page.
+// and an item added today gets a "Latest" bar at the top of the page (today only).
 (() => {
   const DAYS = 7, now = Date.now();
   const t = el => Date.parse(el.dataset.added + 'T00:00:00+05:30');
@@ -83,7 +83,7 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches && !matchMedia('(pr
     if (first && first !== el) first.before(el);
   });
   const top = fresh[fresh.length - 1], bar = document.getElementById('latest');
-  if (top && top.id && bar) {
+  if (top && top.id && bar && now - t(top) < 864e5) {
     const h = top.querySelector('h3');
     bar.href = '#' + top.id;
     bar.innerHTML = '<b>New</b> ' + (h ? h.textContent : 'Latest work') + ' <span>Open →</span>';

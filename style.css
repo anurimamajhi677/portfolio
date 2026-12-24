@@ -73,3 +73,7 @@ summary .new-tag{position:absolute}.is-new summary{position:relative}.new-tag{po
 [id]{scroll-margin-top:130px}
 .flash{outline:3px solid #22d3ee;outline-offset:6px;border-radius:18px;transition:outline-color 2s}
 @keyframes latestIn{from{opacity:0;transform:translate(-50%,-16px)}to{opacity:1;transform:translate(-50%,0)}}
+
+.nav .glow-link{position:relative;color:#fff;font-weight:600;padding:6px 14px;border-radius:999px;background:linear-gradient(90deg,#22c55e33,#22d3ee33);box-shadow:0 0 18px #22d3ee66;animation:glowPulse 2.4s ease-in-out infinite}
+@keyframes glowPulse{0%,100%{box-shadow:0 0 10px #22d3ee55}50%{box-shadow:0 0 26px #22d3eeaa,0 0 6px #22c55e}}
+#teardowns{background:linear-gradient(180deg,var(--bg),#06140f)}
