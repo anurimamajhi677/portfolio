@@ -77,3 +77,5 @@ summary .new-tag{position:absolute}.is-new summary{position:relative}.new-tag{po
 .nav .glow-link{position:relative;color:#fff;font-weight:600;padding:6px 14px;border-radius:999px;background:linear-gradient(90deg,#22c55e33,#22d3ee33);box-shadow:0 0 18px #22d3ee66;animation:glowPulse 2.4s ease-in-out infinite}
 @keyframes glowPulse{0%,100%{box-shadow:0 0 10px #22d3ee55}50%{box-shadow:0 0 26px #22d3eeaa,0 0 6px #22c55e}}
 #teardowns{background:linear-gradient(180deg,var(--bg),#06140f)}
+
+.demo-note{margin:12px 0 0;font-size:13px;color:var(--soft,#9aa3c7);font-family:"Geist Mono",monospace}
