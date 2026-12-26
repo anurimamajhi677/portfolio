@@ -7,6 +7,7 @@ const PROJECTS = [
   { name: 'Groww case study', tag: 'fintech research', color: 0x34d399, href: '#groww' },
   { name: 'ShareChat teardown', tag: 'social · growth', color: 0x22c55e, href: '#sharechat' },
   { name: 'Beespoke teardown', tag: 'AI fashion', color: 0xf472b6, href: '#beespoke' },
+  { name: 'FirstClub teardown', tag: 'quick commerce', color: 0xfbbf24, href: '#firstclub' },
 ];
 
 function go(href) {
@@ -140,9 +141,9 @@ const KB = [
   { k: ['research', 'user', 'users', 'interviews', 'discovery', 'case', 'groww', 'fintech'],
     a: 'She starts every project with users. Example: her Groww case study came from interviews with salaried investors, who invest ₹20–30k less than they plan because savings get used up, which led to a salary-day "Set-Aside Pot".',
     s: [['Groww case study', '#groww'], ['Case studies', '#case-studies']] },
-  { k: ['teardown', 'teardowns', 'sharechat', 'beespoke', 'competitor'],
-    a: 'She has written product teardowns of ShareChat chatrooms (why Tier 2 users won\'t pay, compared with Bigo, TikTok LIVE and Yalla) and Beespoke (an AI fashion app), each with fixes, one feature to build and metrics.',
-    s: [['ShareChat teardown', '#sharechat'], ['Beespoke teardown', '#beespoke']] },
+  { k: ['teardown', 'teardowns', 'sharechat', 'beespoke', 'firstclub', 'grocery', 'commerce', 'competitor'],
+    a: 'She has written product teardowns of ShareChat chatrooms (why Tier 2 users won\'t pay, compared with Bigo, TikTok LIVE and Yalla) Beespoke (an AI fashion app) and FirstClub (why shoppers check quality there, then buy on Blinkit), each with fixes, one feature to build and metrics.',
+    s: [['ShareChat teardown', '#sharechat'], ['Beespoke teardown', '#beespoke'], ['FirstClub teardown', '#firstclub']] },
   { k: ['sql', 'data', 'analytics', 'mixpanel', 'ab', 'a/b', 'experiment', 'metrics', 'python'],
     a: 'Data skills: SQL (CTEs, window functions), Mixpanel, funnels, cohort retention, A/B testing and Python. Examples: an e-commerce retention analysis on 100,000 real orders, and a Mixpanel dashboard for 60 agents that helped cut review errors 40%.',
     s: [['More work', '#work'], ['GitHub', 'https://github.com/anurimamajhi677']] },
