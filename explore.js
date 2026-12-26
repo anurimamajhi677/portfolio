@@ -16,6 +16,7 @@ function go(href) {
 // ---------- Simple list fallback (phones, reduced motion, no WebGL) ----------
 function fallback(stage) {
   stage.classList.add('flat');
+  const tip = document.getElementById('xtip'); if (tip) tip.textContent = 'Tap a card to open the project';
   stage.innerHTML = PROJECTS.map(p =>
     `<a class="xcard" href="${p.href}" ${p.href.startsWith('#') ? '' : 'target="_blank" rel="noopener noreferrer"'} style="--c:#${p.color.toString(16).padStart(6, '0')}"><b>${p.name}</b><span>${p.tag}</span></a>`).join('');
 }
