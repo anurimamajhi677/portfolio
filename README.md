@@ -1,5 +1,5 @@
 # Anurima Majhi · Portfolio
 
-AI Product Owner · Product Manager (Trust & Safety).
+Associate Product Manager candidate (AI products, Trust & Safety).
 
 Live site: https://anurima-majhi.vercel.app

@@ -148,14 +148,14 @@ const KB = [
     a: 'Data skills: SQL (CTEs, window functions), Mixpanel, funnels, cohort retention, A/B testing and Python. Examples: an e-commerce retention analysis on 100,000 real orders, and a Mixpanel dashboard for 60 agents that helped cut review errors 40%.',
     s: [['More work', '#work'], ['GitHub', 'https://github.com/anurimamajhi677']] },
   { k: ['growth', 'marketing', 'youtube', 'ctr', 'views', 'client', 'usiru', 'current', 'now', 'job'],
-    a: 'She is a Project Manager at Usiru Media (since Sep 2026). She grew a client\'s YouTube views and CTR about 400% in 4 months using weekly data, and won a Canadian client on a CAD 8,000/month retainer.',
+    a: 'She is a Project Manager at Usiru Media (since Jun 2026). She grew a client\'s YouTube views and CTR about 400% in 4 months using weekly data, and won a Canadian client on a CAD 8,000/month retainer.',
     s: [['Experience', '#experience']] },
   { k: ['skills', 'tools', 'figma', 'lovable', 'claude', 'jira', 'notion'],
     a: 'Product: user interviews, usability testing, PRDs, prototyping, prioritisation, metrics. Building: Claude Code, Lovable, Figma. Data: SQL, Mixpanel, Python. Tools: Jira, Notion, Monday.com, GitHub.',
     s: [['Experience and skills', '#experience']] },
   { k: ['hire', 'contact', 'email', 'reach', 'available', 'location', 'relocate', 'role', 'roles', 'open'],
-    a: 'She is open to APM, Product Analyst and AI Product roles in Bengaluru, Hyderabad, Pune or Delhi NCR. The best way to reach her is by email, and she replies within a day.',
-    s: [['Email Anurima', 'mailto:anurimamajhi677@gmail.com'], ['LinkedIn', 'https://www.linkedin.com/in/anurima-majhi-117191241/']] },
+    a: 'She is open to Associate Product Manager (APM) roles in Bengaluru, Hyderabad, Pune or Delhi NCR. The best way to reach her is by email, and she replies within a day.',
+    s: [['Email Anurima', 'mailto:anurimamajhi677@gmail.com'], ['LinkedIn', 'https://www.linkedin.com/in/anurimamajhi/']] },
 ];
 const SUGGEST = ['What has she built in edtech?', 'Show her AI work', 'Her biggest impact?', 'How does she do user research?', 'How can I contact her?'];
 
