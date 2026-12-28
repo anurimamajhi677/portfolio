@@ -202,7 +202,9 @@ function agent() {
   const store = (k, v) => { try { return v === undefined ? localStorage.getItem(k) : localStorage.setItem(k, v); } catch (_) { return null; } };
   const logVisit = name => {
     if (!LOG_URL) return;
-    try { fetch(LOG_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ name: name.slice(0, 60), source: src }) }); } catch (_) {}
+    const q = '?name=' + encodeURIComponent(name.slice(0, 60)) + '&source=' + encodeURIComponent(src) + '&t=' + Date.now();
+    try { new Image().src = LOG_URL + q; } catch (_) {}
+    try { fetch(LOG_URL + q, { mode: 'no-cors' }); } catch (_) {}
   };
   const greet = () => add('bot', 'Ask me about Anurima\'s projects, skills or experience. I answer only from her real work.');
   const askName = () => {
