@@ -170,7 +170,7 @@ function answer(q) {
 }
 
 // Google Apps Script web app URL that adds a row to the visitors Sheet. Empty = logging off.
-const LOG_URL = '';
+const LOG_URL = 'https://script.google.com/macros/s/AKfycbyUMf8CYydbpuW2zkEE6AFDa-_wtN2wDmmnjKfMOp6sXz05boSjusLaIO7TI4yhw4bD/exec';
 
 function agent() {
   const btn = document.createElement('button');
