@@ -169,6 +169,9 @@ function answer(q) {
   return score ? best : null;
 }
 
+// Google Apps Script web app URL that adds a row to the visitors Sheet. Empty = logging off.
+const LOG_URL = '';
+
 function agent() {
   const btn = document.createElement('button');
   btn.className = 'ask-btn'; btn.type = 'button'; btn.innerHTML = '<i></i> Ask my portfolio';
@@ -194,7 +197,26 @@ function agent() {
       log.scrollTop = log.scrollHeight;
     }, 550);
   };
-  btn.onclick = () => { box.hidden = !box.hidden; if (!box.hidden) { if (!log.children.length) add('bot', 'Hi! Ask me about Anurima\'s projects, skills or experience. I answer only from her real work.'); input.focus(); } };
+  const qs = new URLSearchParams(location.search);
+  const src = (qs.get('src') || qs.get('utm_source') || (document.referrer ? new URL(document.referrer).hostname : 'direct')).slice(0, 40);
+  const store = (k, v) => { try { return v === undefined ? localStorage.getItem(k) : localStorage.setItem(k, v); } catch (_) { return null; } };
+  const logVisit = name => {
+    if (!LOG_URL) return;
+    try { fetch(LOG_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ name: name.slice(0, 60), source: src }) }); } catch (_) {}
+  };
+  const greet = () => add('bot', 'Ask me about Anurima\'s projects, skills or experience. I answer only from her real work.');
+  const askName = () => {
+    const m = add('bot', `Hi! What's your name? <span class="muted">(optional: it's saved so Anurima knows who visited)</span>
+      <form class="ask-name"><input type="text" maxlength="60" placeholder="Your name" aria-label="Your name"><button type="submit">Save</button><button type="button" class="skip">Skip</button></form>`);
+    const f = m.querySelector('form'), ni = f.querySelector('input');
+    const done = name => { f.remove(); store('pf:named', '1'); if (name) { logVisit(name); add('bot', `Nice to meet you, ${esc(name)}!`); } greet(); input.focus(); };
+    f.onsubmit = e => { e.preventDefault(); done(ni.value.trim()); };
+    f.querySelector('.skip').onclick = () => done('');
+    ni.focus();
+  };
+  const open = () => { box.hidden = false; if (!log.children.length) { store('pf:named') ? (greet(), input.focus()) : askName(); } else input.focus(); };
+  btn.onclick = () => box.hidden ? open() : (box.hidden = true);
+  if (qs.has('ask') || location.hash === '#ask') setTimeout(open, 600);
   box.querySelector('.ask-x').onclick = () => { box.hidden = true; btn.focus(); };
   box.querySelector('.ask-chips').onclick = e => { if (e.target.tagName === 'BUTTON') ask(e.target.textContent); };
   box.querySelector('form').onsubmit = e => { e.preventDefault(); ask(input.value); input.value = ''; };

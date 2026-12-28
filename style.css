@@ -110,3 +110,9 @@ summary .new-tag{position:absolute}.is-new summary{position:relative}.new-tag{po
 .ask-f{display:flex;gap:8px;padding:12px;border-top:1px solid #ffffff14}.ask-f input{flex:1;min-width:0;padding:10px 12px;border-radius:10px;border:1px solid #ffffff22;background:#070920;color:#fff;font:inherit}
 .ask-f button{border:0;border-radius:10px;padding:0 14px;background:#22d3ee;color:#04111a;font-weight:700;cursor:pointer}
 @media (prefers-reduced-motion:reduce){.ask-btn i,.dots i{animation:none}}
+
+.ask-name{display:flex;gap:6px;margin-top:8px}
+.ask-name input{flex:1;min-width:0;padding:7px 10px;border:1px solid #cbd5e1;border-radius:8px;font:inherit}
+.ask-name button{padding:7px 12px;border:0;border-radius:8px;background:#0369a1;color:#fff;font:inherit;cursor:pointer}
+.ask-name .skip{background:#e2e8f0;color:#0f172a}
+.ask-m .muted{display:block;font-size:.8em;opacity:.7;margin-top:2px}
