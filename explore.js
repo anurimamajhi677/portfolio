@@ -148,7 +148,7 @@ const KB = [
     a: 'Data skills: SQL (CTEs, window functions), Mixpanel, funnels, cohort retention, A/B testing and Python. Examples: an e-commerce retention analysis on 100,000 real orders, and a Mixpanel dashboard for 60 agents that helped cut review errors 40%.',
     s: [['More work', '#work'], ['GitHub', 'https://github.com/anurimamajhi677']] },
   { k: ['growth', 'marketing', 'youtube', 'ctr', 'views', 'client', 'usiru', 'current', 'now', 'job'],
-    a: 'She is a Project Manager at Usiru Media (since Jun 2026). She grew a client\'s YouTube views and CTR about 400% in 4 months using weekly data, and won a Canadian client on a CAD 8,000/month retainer.',
+    a: 'She is a Project Manager at Usiru Media (since Sep 2026). She grew a client\'s YouTube views and CTR about 400% in 4 months using weekly data, and won a Canadian client on a CAD 8,000/month retainer.',
     s: [['Experience', '#experience']] },
   { k: ['skills', 'tools', 'figma', 'lovable', 'claude', 'jira', 'notion'],
     a: 'Product: user interviews, usability testing, PRDs, prototyping, prioritisation, metrics. Building: Claude Code, Lovable, Figma. Data: SQL, Mixpanel, Python. Tools: Jira, Notion, Monday.com, GitHub.',
