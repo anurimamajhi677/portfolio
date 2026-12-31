@@ -143,7 +143,7 @@ const KB = [
     a: 'She starts every project with users. Example: her Groww case study came from interviews with salaried investors, who invest ₹20–30k less than they plan because savings get used up, which led to a salary-day "Set-Aside Pot".',
     s: [['Groww case study', '#groww'], ['Case studies', '#case-studies']] },
   { k: ['teardown', 'teardowns', 'sharechat', 'beespoke', 'firstclub', 'frnd', 'safety', 'grocery', 'commerce', 'competitor'],
-    a: 'She has written product teardowns of ShareChat chatrooms (why Tier 2 users won\'t pay, compared with Bigo, TikTok LIVE and Yalla) Beespoke (an AI fashion app) and FirstClub (why shoppers check quality there, then buy on Blinkit), and FRND (growing paid conversations safely, with a monthly pack and ongoing checks on earning accounts), each with fixes, one feature to build and metrics.',
+    a: 'She has written product teardowns of ShareChat chatrooms (why Tier 2 users won\'t pay, compared with Bigo, TikTok LIVE and Yalla) Beespoke (an AI fashion app) and FirstClub (why shoppers check quality there, then buy on Blinkit), and FRND (growing paid conversations safely, with a small trial pack, a monthly pack and a live abuse shield for audio calls), each with fixes, one feature to build and metrics.',
     s: [['FRND teardown', '#frnd'], ['ShareChat teardown', '#sharechat'], ['Beespoke teardown', '#beespoke'], ['FirstClub teardown', '#firstclub']] },
   { k: ['sql', 'data', 'analytics', 'mixpanel', 'ab', 'a/b', 'experiment', 'metrics', 'python'],
     a: 'Data skills: SQL (CTEs, window functions), Mixpanel, funnels, cohort retention, A/B testing and Python. Examples: an e-commerce retention analysis on 100,000 real orders, and a Mixpanel dashboard for 60 agents that helped cut review errors 40%.',
